@@ -1,0 +1,718 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY GERAL */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #e6f6ee, #f3f6f4);
+    color: #333;
+}
+
+/* HEADER (a tua tabela vai ficar a parecer uma barra) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: linear-gradient(135deg, #007a4a, #00a859);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+/* LOGO NO TOPO */
+.site-logo {
+    padding: 12px 30px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-align: left;
+}
+
+/* NAV DO TOPO */
+.site-nav {
+    padding: 8px 30px;
+    text-align: right;
+}
+
+.site-nav .container {
+    display: inline-block;
+}
+
+/* BOTÕES DO MENU */
+.nav-btn {
+    border: none;
+    color: #007a4a;
+    background-color: #ffffff;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 999px;
+    padding: 6px 16px;
+    margin-left: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #e9f7f0;
+    color: #005e38;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* TÍTULO / TEXTO CENTRAL */
+.page-title {
+    max-width: 900px;
+    margin: 120px auto 0;
+    padding: 20px 24px;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #004d30;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* ESTATÍSTICAS SECÇÃO */
+.statistics-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.statistics-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #007a4a;
+    font-weight: 600;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 0 auto 40px;
+}
+
+.stat-box {
+    background: linear-gradient(135deg, #f0f9f5, #ffffff);
+    border: 2px solid #00a859;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 168, 89, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 168, 89, 0.2);
+}
+
+.stat-box h3 {
+    color: #007a4a;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.stat-box p {
+    margin: 8px auto;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.stat-box p strong {
+    color: #007a4a;
+}
+
+.stat-info {
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.stats-message {
+    background: linear-gradient(135deg, #007a4a, #00a859);
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 122, 74, 0.2);
+}
+
+.stats-message p {
+    margin: 12px auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 60px;
+    padding: 24px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* FUNDO GERAL PARA PÁGINAS DE AUTENTICAÇÃO */
+.auth-page {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #e6f6ee, #f3f6f4);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+/* CARTÃO CENTRAL (LOGIN / REGISTO) */
+.auth-card {
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+    padding: 28px 32px;
+    max-width: 480px;
+    width: 100%;
+    z-index: 2;
+}
+
+/* CARTÃO INTERIOR (ONDE ESTÁ O FORM) */
+.info-card {
+    border: none;
+    text-align: center;
+    padding: 18px 16px 22px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+    margin: 0 auto;
+}
+
+/* ÍCONE DO TOPO */
+.info-icon {
+    font-size: 48px;
+    color: #00a859;
+    margin-bottom: 8px;
+}
+
+/* TÍTULO "REGISTO" / "LOGIN" */
+.highlight-text {
+    display: block;
+    font-size: 1.3rem;
+    color: #004d30;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+/* ALERTAS */
+.alert-error {
+    background-color: #fdecea;
+    color: #c0392b;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.alert-success {
+    background-color: #e6f8ec;
+    color: #1e8449;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+/* INPUTS */
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-control::placeholder {
+    color: #b0b0b0;
+}
+
+.form-control:focus {
+    border-color: #00a859;
+    box-shadow: 0 0 0 3px rgba(0,168,89,0.12);
+    background-color: #f9fffc;
+}
+
+/* SELECT */
+.form-select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #d6d6d6;
+    background-color: #fff;
+    font-size: 0.95rem;
+    margin-top: 4px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-select:focus {
+    border-color: #00a859;
+    box-shadow: 0 0 0 3px rgba(0,168,89,0.12);
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-primary {
+    width: 100%;
+    background-color: #00a859;
+    color: #ffffff;
+    border: none;
+    padding: 11px;
+    border-radius: 9px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.08s ease;
+}
+
+.btn-primary:hover {
+    background-color: #009451;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+.btn-primary:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+/* ELEMENTOS DECORATIVOS QUE JÁ TENS (OPCIONAL) */
+.purple-bg span {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(137, 196, 244, 0.25);
+}
+
+/* GLOW LINE (LINHA LUMINOSA) */
+.glow-line {
+    margin-top: 18px;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, transparent, #00a859, transparent);
+}
+/* MODO MAPA – APROVEITA O FUNDO DA auth-page */
+/* LAYOUT BASE DO MAPA EM ECRÃ CHEIO */
+.map-body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #e6f6ee, #f3f6f4);
+    color: #333;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* BARRA SUPERIOR DO MAPA (BOTÃO + FILTRO) */
+.map-topbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    background: linear-gradient(135deg, #007a4a, #00a859);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    z-index: 1000;
+}
+
+.map-topbar-left,
+.map-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* BOTÃO MAPA (COERENTE COM nav-btn) */
+.map-btn {
+    border: none;
+    color: #007a4a;
+    background-color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.map-btn:hover {
+    background-color: #e9f7f0;
+    color: #005e38;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* SELECT DO FILTRO (TPRS_DESC) */
+.map-select {
+    border-radius: 999px;
+    border: none;
+    padding: 6px 18px;
+    font-size: 0.9rem;
+    outline: none;
+    color: #333;
+    min-width: 200px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* INPUT DE PESQUISA */
+.map-input {
+    border-radius: 999px;
+    border: none;
+    padding: 6px 18px;
+    font-size: 0.9rem;
+    outline: none;
+    color: #333;
+    min-width: 250px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* MAPA OCUPA O RESTO DO ECRÃ */
+#map {
+    flex: 1;
+    width: 100%;
+}
+
+.user-badge {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: rgba(255,255,255,0.15);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+/* LAYOUT GERAL DO ADMIN */
+.admin-body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #e6f6ee, #f3f6f4);
+    color: #333;
+}
+
+.admin-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 16px 40px;
+}
+
+/* HEADER ADMIN */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #007a4a, #00a859);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.admin-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.admin-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* REUTILIZA user-badge e nav-btn já definidos */
+
+/* SECÇÃO PRINCIPAL */
+.admin-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CARTÕES ADMIN */
+.admin-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.admin-section-title {
+    font-size: 1.1rem;
+    color: #004d30;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* FORMULÁRIO ADMIN */
+.admin-form .form-group {
+    margin-bottom: 14px;
+}
+
+/* TABELA ADMIN */
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.admin-table thead {
+    background-color: #e9f7f0;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.admin-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.admin-table tr:hover {
+    background-color: #f0f9f4;
+}
+
+/* LINKS DE AÇÃO */
+.admin-link-danger {
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.admin-link-danger:hover {
+    text-decoration: underline;
+}
+
+/* LINHA VAZIA */
+.admin-empty {
+    text-align: center;
+    color: #777;
+    font-style: italic;
+}
+.contact-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #e6f6ee, #f3f6f4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.contact-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    width: 100%;
+    max-width: 480px;
+    padding: 26px 30px;
+}
+
+.contact-container h2 {
+    color: #004d30;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control::placeholder {
+    color: #b0b0b0;
+}
+
+.form-control:focus {
+    border-color: #00a859;
+    box-shadow: 0 0 0 3px rgba(0,168,89,0.12);
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #00a859;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.08s ease;
+}
+
+.btn-primary:hover {
+    background-color: #009451;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+.btn-primary:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+/* VERIFICAÇÃO */
+.verification-card {
+    max-width: 500px;
+}
+
+.verification-box {
+    width: 100%;
+    padding: 20px 18px 24px;
+}
+
+.verification-header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.verification-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e9f7f0, #d7f4e3);
+    color: #00a859;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 168, 89, 0.14);
+}
+
+.verification-heading {
+    margin-bottom: 8px;
+    font-size: 1.45rem;
+}
+
+.verification-text {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.verification-btn-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.verification-footer {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 0.92rem;
+    color: #666;
+}
+
+.verification-link {
+    color: #007a4a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.verification-link:hover {
+    text-decoration: underline;
+}
+
+.verify-shape {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(137, 196, 244, 0.18);
+    z-index: 0;
+}
+
+.verify-shape-1 {
+    width: 180px;
+    height: 180px;
+    top: 8%;
+    left: 10%;
+}
+
+.verify-shape-2 {
+    width: 120px;
+    height: 120px;
+    bottom: 10%;
+    right: 14%;
+}
+
+.verify-shape-3 {
+    width: 90px;
+    height: 90px;
+    top: 22%;
+    right: 22%;
+}
+
+.verify-shape-4 {
+    width: 140px;
+    height: 140px;
+    bottom: 18%;
+    left: 20%;
+}
+
+/* Reutiliza .nav-btn para manter o estilo do site */
